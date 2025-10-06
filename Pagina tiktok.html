@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bienvenidos Team Jhose</title>
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --accent1:#ff7a7a;
+      --accent2:#ffb86b;
+      --accent3:#6ad7ff;
+      --accent4:#8ef78e;
+      --text:#333;
+      --muted:#7b7b7b;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg, #e9f7ff 0%, #f6f8fb 100%);
+      color:var(--text);
+      display:flex;
+      min-height:100vh;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .container{
+      width:100%;
+      max-width:420px;
+      background:var(--card);
+      border-radius:20px;
+      box-shadow:0 8px 30px rgba(20,30,50,0.08);
+      padding:20px;
+      text-align:center;
+    }
+    .badge{
+      background:linear-gradient(90deg,var(--accent3),var(--accent1));
+      color:white;
+      font-weight:600;
+      padding:8px 12px;
+      border-radius:999px;
+      display:inline-block;
+      font-size:13px;
+      margin-bottom:12px;
+    }
+    .avatar{
+      width:120px;
+      height:120px;
+      border-radius:999px;
+      overflow:hidden;
+      margin:0 auto 12px;
+      border:6px solid #fff;
+      box-shadow:0 6px 18px rgba(30,40,70,0.08);
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{margin:8px 0 18px;font-size:20px}
+    .links{display:flex;flex-direction:column;gap:12px;padding:6px 12px 20px}
+    .btn{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      text-decoration:none;
+      padding:14px 16px;
+      border-radius:14px;
+      font-weight:700;
+      color:white;
+      box-shadow:0 6px 12px rgba(10,20,40,0.06);
+      transition:transform .08s ease, box-shadow .08s ease;
+    }
+    .btn svg{width:22px;height:22px;flex-shrink:0}
+    .btn:active{transform:translateY(1px)}
+    .youtube{background:linear-gradient(90deg,#ff4b4b,#ff7a7a)}
+    .instagram{background:linear-gradient(90deg,#f58529,#dd2a7b)}
+    .whatsapp{background:linear-gradient(90deg,#25D366,#19a974)}
+    .facebook{background:linear-gradient(90deg,#3b5998,#35509c)}
+    .small-note{font-size:13px;color:var(--muted);margin-top:12px}
+    @media (max-width:420px){
+      .container{padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main" aria-labelledby="main-title">
+    <div class="badge">Únete y apoya</div>
+
+    <div class="avatar">
+      <img src="jhoselyn.jpg" alt="Foto de perfil" class="profile-img">
+    </div>
+
+    <h1 id="main-title">Bienvenidos Team Jhose</h1>
+
+    <div class="links">
+      <a class="btn youtube" href="https://www.youtube.com/@jhoselynseveriche4440" target="_blank" rel="noopener">
+        <img src="youtube-removebg-preview.png" alt="YouTube" style="width:22px;height:22px;">
+        Ver mi YouTube
+      </a>
+
+      <a class="btn instagram" href="https://www.instagram.com/jhoselyn_severiche?igsh=Y2JxbzhoMng2YTYz" target="_blank" rel="noopener">
+        <img src="intsgram-removebg-preview.png" alt="YouTube" style="width:22px;height:22px;">
+        Ver mi Instagram
+      </a>
+
+      <a class="btn whatsapp" href="https://chat.whatsapp.com/E80sJSvuO2wJM02XIuWzJs?mode=ems_copy_t" target="_blank" rel="noopener">
+        <img src="whatsApp-removebg-preview.png" alt="YouTube" style="width:24px;height:22px;">
+        Unirme al WhatsApp
+      </a>
+
+      <a class="btn facebook" href="https://www.facebook.com/share/1E9ADcYNqq/" target="_blank" rel="noopener">
+        <img src="facebook-removebg-preview.png" alt="YouTube" style="width:22px;height:22px;">
+        Visitar Facebook
+      </a>
+    </div>
+
+    <div class="small-note">
+      © 2025 Team Jhose — Todos los derechos reservados.
+    </div>
+  </div>
+</body>
+</html>
